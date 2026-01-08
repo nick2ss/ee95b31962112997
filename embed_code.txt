@@ -1,0 +1,8 @@
+Video URL:
+https://nick2ss.github.io/player/?list=https://raw.githubusercontent.com/nick2ss/ee95b31962112997/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://nick2ss.github.io/player/?list=https://raw.githubusercontent.com/nick2ss/ee95b31962112997/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Thumbnail URL:
+https://i.ibb.co/fGx4gq4X/Chhota-Bheem-S11-E542-the-Monkey-King-1080p-Voot-Kids-WEB-DL-AAC2-0-x264-Dead-Toons-thumbnail.jpg
